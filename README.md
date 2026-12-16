@@ -1,9 +1,8 @@
 # kiri-source-chronicle.nvim
 
 Browse [chronicle.nvim](https://github.com/yukimemi/chronicle.nvim) read and
-write history in [kiri.nvim](https://github.com/yukimemi/kiri.nvim), without
-Snacks. The empty query lists the most recent paths first. Select with
-`<CR>` to open a file.
+write history in [kiri.nvim](https://github.com/yukimemi/kiri.nvim). The empty
+query lists the most recent paths first. Select with `<CR>` to open a file.
 
 ## Setup
 
